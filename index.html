@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> site mohamed aroussi مرحبا بالجميع
+ </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>site mohamed aroussi مرحبا بالجميع يمكنك تحدث معي بصوت</h1>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <!-- Chat messages will be appended here -->
+        </div>
+        <div class="chat-input">
+            <input type="file" id="image-input" accept="image/*" multiple style="display: none;">
+            <button id="upload-button" class="icon-button">🖼️</button>
+            <button id="generate-image-button" class="icon-button">✨</button>
+            <button id="mic-button" class="icon-button">🎤</button>
+            <button id="google-drive-auth-button" class="icon-button" title="Authenticate Google Drive">☁️</button>
+            <button id="upload-to-drive-button" class="icon-button" title="Upload to Google Drive" style="display: none;">⬆️</button>
+            <button id="edit-image-button" class="icon-button" title="Edit Image" style="display: none;">✂️</button>
+            <button id="generative-edit-button" class="icon-button" title="Generative Edit Image" style="display: none;">🪄</button>
+            <input type="text" id="user-input" placeholder="Type your message or image request...">
+            <button id="send-button">Send</button>
+        </div>
+        <div class="loading-indicator" id="loading-indicator">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
